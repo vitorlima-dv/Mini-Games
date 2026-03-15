@@ -14,12 +14,12 @@ int main()
     int opcao_menu;
     int opcao_jogar_novamente;
 
-    // Vari·veis do Jogo 1 (pergunta e resposta)
+    // Vari√°veis do Jogo 1 (pergunta e resposta)
     int jogando_g1;
     int pergunta_atual;
     char resposta_g1;
 
-    // Vari·veis do Jogo 2 (cobra na caixa)
+    // Vari√°veis do Jogo 2 (cobra na caixa)
     int jogando_g2;
     int p1_nome;
     int p2_nome;
@@ -35,7 +35,7 @@ int main()
     int jogo2_fim;
     int sorteio_valido;
 
-    // Vari·veis do Jogo 3 (gousmas war)
+    // Vari√°veis do Jogo 3 (gousmas war)
     int jogando_g3;
     int furia_p1_g1;
     int furia_p1_g2;
@@ -74,25 +74,88 @@ int main()
                 
                 
                 while (pergunta_atual <= 5) {
-                    printf("\n%d∞ pergunta: Qual a capital do Peru?\n", pergunta_atual);
-                    printf("A. Lima\nB. BrasÌlia\nC. Buenos Aires\nD. Bogot·\nE. La paz\n");
-                    printf("Sua resposta: ");
-                    scanf(" %c", &resposta_g1);
+                    
+                    if (pergunta_atual == 1) {
+                        printf("\n%d¬∞ pergunta: Qual a capital do Peru?\n", pergunta_atual);
+                        printf("A. Lima\nB. Bras√≠lia\nC. Buenos Aires\nD. Bogot√°\n");
+                        printf("Sua resposta: ");
+                        scanf(" %c", &resposta_g1);
 
-                    if (resposta_g1 == 'A' || resposta_g1 == 'a') {
-                        printf("Correto!\n");
-                        pergunta_atual = pergunta_atual + 1; 
-                    } else {
-                        printf("Errado! A resposta correta era A. Lima.\n");
-                        printf("Reiniciando o jogo...\n");
-                        pergunta_atual = 1; 
+                        if (resposta_g1 == 'A' || resposta_g1 == 'a') {
+                            printf("Correto!\n");
+                            pergunta_atual = pergunta_atual + 1; 
+                        } else {
+                            printf("Errado! A resposta correta era A. Lima.\n");
+                            printf("Reiniciando o jogo...\n");
+                            pergunta_atual = 1; 
+                        }
+                    } 
+                    else if (pergunta_atual == 2) {
+                        printf("\n%d¬∞ pergunta: Quanto √© 1+1?\n", pergunta_atual);
+                        printf("A. 2\nB. 3\nC. 4\nD. 5\n");
+                        printf("Sua resposta: ");
+                        scanf(" %c", &resposta_g1);
+
+                        if (resposta_g1 == 'A' || resposta_g1 == 'a') {
+                            printf("Correto!\n");
+                            pergunta_atual = pergunta_atual + 1; 
+                        } else {
+                            printf("Errado! A resposta correta era A. 2.\n");
+                            printf("Reiniciando o jogo...\n");
+                            pergunta_atual = 1; 
+                        }
+                    }
+                    else if (pergunta_atual == 3) {
+                        printf("\n%d¬∞ pergunta: Quantos anos demora para se formar em ci√™ncia da computa√ß√£o?\n", pergunta_atual);
+                        printf("A. 3 anos\nB. 6 anos\nC. 4 anos\nD. 5 Anos\n");
+                        printf("Sua resposta: ");
+                        scanf(" %c", &resposta_g1);
+
+                        if (resposta_g1 == 'C' || resposta_g1 == 'c') {
+                            printf("Correto!\n");
+                            pergunta_atual = pergunta_atual + 1; 
+                        } else {
+                            printf("Errado! A resposta correta era C. 4 anos.\n");
+                            printf("Reiniciando o jogo...\n");
+                            pergunta_atual = 1; 
+                        }
+                    }
+                    else if (pergunta_atual == 4) {
+                        printf("\n%d¬∞ pergunta: Qual o nome do cantor do nirvana?\n", pergunta_atual);
+                        printf("A. Kurt Cobain\nB. PaulMccourtney\nC. Dave Grohl\nD. Courtney Love\n");
+                        printf("Sua resposta: ");
+                        scanf(" %c", &resposta_g1);
+
+                        if (resposta_g1 == 'A' || resposta_g1 == 'a') {
+                            printf("Correto!\n");
+                            pergunta_atual = pergunta_atual + 1; 
+                        } else {
+                            printf("Errado! A resposta correta era A. Kurt Cobain.\n");
+                            printf("Reiniciando o jogo...\n");
+                            pergunta_atual = 1; 
+                        }
+                    }
+                    else if (pergunta_atual == 5) {
+                        printf("\n%d¬∞ pergunta: Em que ano estamos?\n", pergunta_atual);
+                        printf("A. 2020\nB. 2023\nC. 2024\nD. 2026\n");
+                        printf("Sua resposta: ");
+                        scanf(" %c", &resposta_g1);
+
+                        if (resposta_g1 == 'D' || resposta_g1 == 'd') {
+                            printf("Correto!\n");
+                            pergunta_atual = pergunta_atual + 1; 
+                        } else {
+                            printf("Errado! A resposta correta era D. 2026.\n");
+                            printf("Reiniciando o jogo...\n");
+                            pergunta_atual = 1; 
+                        }
                     }
                 }
 
                 
                 opcao_jogar_novamente = 0;
                 while (opcao_jogar_novamente != 1 && opcao_jogar_novamente != 2) {
-                    printf("\nParabÈns! VocÍ respondeu todas as perguntas corretamente!\n");
+                    printf("\nParab√©ns! Voc√™ respondeu todas as perguntas corretamente!\n");
                     printf("1. Jogar novamente\n");
                     printf("2. Voltar para o menu principal\n");
                     printf("Escolha: ");
@@ -125,7 +188,7 @@ int main()
                 }
 
                 
-                printf("\n--- PREPARA«√O ---\n");
+                printf("\n--- PREPARA√á√ÉO ---\n");
                 printf("Lista de Nomes:\n");
                 printf("1. Roberto\n2. Arthur\n3. Vitor\n4. Daniel\n5. Lucas\n6. Beatriz\n7. Ana\n");
                 
@@ -159,20 +222,20 @@ int main()
                         if (caixa_escolhida >= 1 && caixa_escolhida <= 5) {
                             
                             if (caixa_escolhida == 1 && caixa1_aberta == 1) {
-                                printf("Caixa 1 ja est· aberta!\n");
+                                printf("Caixa 1 ja est√° aberta!\n");
                             } else if (caixa_escolhida == 2 && caixa2_aberta == 1) {
-                                printf("Caixa 2 ja est· aberta!\n");
+                                printf("Caixa 2 ja est√° aberta!\n");
                             } else if (caixa_escolhida == 3 && caixa3_aberta == 1) {
-                                printf("Caixa 3 ja est· aberta!\n");
+                                printf("Caixa 3 ja est√° aberta!\n");
                             } else if (caixa_escolhida == 4 && caixa4_aberta == 1) {
-                                printf("Caixa 4 ja est· aberta!\n");
+                                printf("Caixa 4 ja est√° aberta!\n");
                             } else if (caixa_escolhida == 5 && caixa5_aberta == 1) {
-                                printf("Caixa 5 ja est· aberta!\n");
+                                printf("Caixa 5 ja est√° aberta!\n");
                             } else {
                                 sorteio_valido = 1; 
                             }
                         } else {
-                            printf("Opcao inv·lida! Escolha de 1 a 5.\n");
+                            printf("Opcao inv√°lida! Escolha de 1 a 5.\n");
                         }
                     }
 
@@ -183,13 +246,13 @@ int main()
                     else if (caixa_escolhida == 5) caixa5_aberta = 1;
                     
                     if (caixa_escolhida == caixa_botao) {
-                        printf("\n>>> BOT√O ENCONTRADO! O Jogador %d VENCEU a partida! <<<\n", turno_g2);
+                        printf("\n>>> BOT√ÉO ENCONTRADO! O Jogador %d VENCEU a partida! <<<\n", turno_g2);
                         jogo2_fim = 1;
                     } else if (caixa_escolhida == caixa_cobra) {
                         printf("\n>>> COBRA ENCONTRADA! O Jogador %d PERDEU a partida! <<<\n", turno_g2);
                         jogo2_fim = 1;
                     } else {
-                        printf("A caixa est· VAZIA. Ufa...\n");
+                        printf("A caixa est√° VAZIA. Ufa...\n");
                         
                         if (turno_g2 == 1) {
                             turno_g2 = 2;
@@ -233,15 +296,15 @@ int main()
                     
                     printf("JOGADOR 1:\n");
                     printf("Gousma 1: ");
-                    if (furia_p1_g1 > 5) printf("[DESTRUÕDA]"); else printf("F˙ria %d", furia_p1_g1);
+                    if (furia_p1_g1 > 5) printf("[DESTRU√çDA]"); else printf("F√∫ria %d", furia_p1_g1);
                     printf(" | Gousma 2: ");
-                    if (furia_p1_g2 > 5) printf("[DESTRUÕDA]\n"); else printf("F˙ria %d\n", furia_p1_g2);
+                    if (furia_p1_g2 > 5) printf("[DESTRU√çDA]\n"); else printf("F√∫ria %d\n", furia_p1_g2);
 
                     printf("\nJOGADOR 2:\n");
                     printf("Gousma 1: ");
-                    if (furia_p2_g1 > 5) printf("[DESTRUÕDA]"); else printf("F˙ria %d", furia_p2_g1);
+                    if (furia_p2_g1 > 5) printf("[DESTRU√çDA]"); else printf("F√∫ria %d", furia_p2_g1);
                     printf(" | Gousma 2: ");
-                    if (furia_p2_g2 > 5) printf("[DESTRUÕDA]\n"); else printf("F˙ria %d\n", furia_p2_g2);
+                    if (furia_p2_g2 > 5) printf("[DESTRU√çDA]\n"); else printf("F√∫ria %d\n", furia_p2_g2);
                     printf("=========================================\n");
 
                     printf("\nTurno do Jogador %d\n", turno_g3);
@@ -250,7 +313,7 @@ int main()
                     while (acao_sucesso == 0) {
                         acao_g3 = 0;
                         while (acao_g3 != 1 && acao_g3 != 2) {
-                            printf("1. Atacar\n2. Dividir\nEscolha sua aÁ„o: ");
+                            printf("1. Atacar\n2. Dividir\nEscolha sua a√ß√£o: ");
                             scanf("%d", &acao_g3);
                         }
 
@@ -265,11 +328,11 @@ int main()
                                 if (turno_g3 == 1) {
                                     if (gousma_atacante == 1 && furia_p1_g1 <= 5) entrada_valida = 1;
                                     else if (gousma_atacante == 2 && furia_p1_g2 <= 5) entrada_valida = 1;
-                                    else printf("Gousma inv·lida ou destruÌda.\n");
+                                    else printf("Gousma inv√°lida ou destru√≠da.\n");
                                 } else {
                                     if (gousma_atacante == 1 && furia_p2_g1 <= 5) entrada_valida = 1;
                                     else if (gousma_atacante == 2 && furia_p2_g2 <= 5) entrada_valida = 1;
-                                    else printf("Gousma inv·lida ou destruÌda.\n");
+                                    else printf("Gousma inv√°lida ou destru√≠da.\n");
                                 }
                             }
 
@@ -282,11 +345,11 @@ int main()
                                 if (turno_g3 == 1) { 
                                     if (gousma_alvo == 1 && furia_p2_g1 <= 5) entrada_valida = 1;
                                     else if (gousma_alvo == 2 && furia_p2_g2 <= 5) entrada_valida = 1;
-                                    else printf("Alvo inv·lido ou destruÌdo.\n");
+                                    else printf("Alvo inv√°lido ou destru√≠do.\n");
                                 } else {
                                     if (gousma_alvo == 1 && furia_p1_g1 <= 5) entrada_valida = 1;
                                     else if (gousma_alvo == 2 && furia_p1_g2 <= 5) entrada_valida = 1;
-                                    else printf("Alvo inv·lido ou destruÌdo.\n");
+                                    else printf("Alvo inv√°lido ou destru√≠do.\n");
                                 }
                             }
 
@@ -318,7 +381,7 @@ int main()
                             }
 
                             if (pode_dividir == 0) {
-                                printf("ImpossÌvel dividir! Voce n„o tem nenhuma Gousma com f˙ria suficiente (mÌnimo 1).\n");
+                                printf("Imposs√≠vel dividir! Voce n√£o tem nenhuma Gousma com f√∫ria suficiente (m√≠nimo 1).\n");
                             } else {
                                 entrada_valida = 0;
                                 while (entrada_valida == 0) {
@@ -328,29 +391,29 @@ int main()
                                     if (turno_g3 == 1) {
                                         if (gousma_doadora == 1 && furia_p1_g1 > 1 && furia_p1_g1 <= 5) entrada_valida = 1;
                                         else if (gousma_doadora == 2 && furia_p1_g2 > 1 && furia_p1_g2 <= 5) entrada_valida = 1;
-                                        else printf("Doadora inv·lida (precisa estar viva e ter f˙ria maior que 1).\n");
+                                        else printf("Doadora inv√°lida (precisa estar viva e ter f√∫ria maior que 1).\n");
                                     } else {
                                         if (gousma_doadora == 1 && furia_p2_g1 > 1 && furia_p2_g1 <= 5) entrada_valida = 1;
                                         else if (gousma_doadora == 2 && furia_p2_g2 > 1 && furia_p2_g2 <= 5) entrada_valida = 1;
-                                        else printf("Doadora inv·lida (precisa estar viva e ter f˙ria maior que 1).\n");
+                                        else printf("Doadora inv√°lida (precisa estar viva e ter f√∫ria maior que 1).\n");
                                     }
                                 }
 
                                 quantidade_transferida = 0;
                                 entrada_valida = 0;
                                 while (entrada_valida == 0) {
-                                    printf("Quantidade de f˙ria a transferir: ");
+                                    printf("Quantidade de f√∫ria a transferir: ");
                                     scanf("%d", &quantidade_transferida);
                                     
                                     if (quantidade_transferida >= 1) {
                                         if (turno_g3 == 1) {
                                             if (gousma_doadora == 1 && quantidade_transferida < furia_p1_g1) entrada_valida = 1;
                                             else if (gousma_doadora == 2 && quantidade_transferida < furia_p1_g2) entrada_valida = 1;
-                                            else printf("Quantidade inv·lida! N„o pode zerar a Gousma doadora.\n");
+                                            else printf("Quantidade inv√°lida! N√£o pode zerar a Gousma doadora.\n");
                                         } else {
                                             if (gousma_doadora == 1 && quantidade_transferida < furia_p2_g1) entrada_valida = 1;
                                             else if (gousma_doadora == 2 && quantidade_transferida < furia_p2_g2) entrada_valida = 1;
-                                            else printf("Quantidade inv·lida! N„o pode zerar a Gousma doadora.\n");
+                                            else printf("Quantidade inv√°lida! N√£o pode zerar a Gousma doadora.\n");
                                         }
                                     } else {
                                         printf("Deve transferir pelo menos 1 ponto.\n");
@@ -385,10 +448,10 @@ int main()
 
                     
                     if (furia_p1_g1 > 5 && furia_p1_g2 > 5) {
-                        printf("\n>>> JOGADOR 2 VENCEU! Ambas as Gousmas do Jogador 1 foram destruÌdas! <<<\n");
+                        printf("\n>>> JOGADOR 2 VENCEU! Ambas as Gousmas do Jogador 1 foram destru√≠das! <<<\n");
                         jogo3_fim = 1;
                     } else if (furia_p2_g1 > 5 && furia_p2_g2 > 5) {
-                        printf("\n>>> JOGADOR 1 VENCEU! Ambas as Gousmas do Jogador 2 foram destruÌdas! <<<\n");
+                        printf("\n>>> JOGADOR 1 VENCEU! Ambas as Gousmas do Jogador 2 foram destru√≠das! <<<\n");
                         jogo3_fim = 1;
                     }
 
@@ -416,9 +479,9 @@ int main()
         }
         
         else if (opcao_menu == 4) {
-            printf("\nEncerrando o programa... Te vejo na prÛxima!\n");
+            printf("\nEncerrando o programa... Te vejo na pr√≥xima!\n");
         } else {
-            printf("\nOpc„o inv·lida. Tente novamente.\n");
+            printf("\nOpc√£o inv√°lida. Tente novamente.\n");
         }
     }
 
